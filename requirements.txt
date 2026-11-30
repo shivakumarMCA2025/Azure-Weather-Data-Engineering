@@ -1,0 +1,7 @@
+requests>=2.31.0
+pandas>=2.1.0
+python-dotenv>=1.0.0
+azure-storage-blob>=12.19.0
+pyodbc>=5.0.0
+streamlit>=1.32.0
+plotly>=5.18.0
